@@ -1,0 +1,22 @@
+[project]
+name = "fullcycle-mba-ia-desafio-6"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "eduardognery", email = "78452194+eduardognery@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "google-adk===2.2.0",
+    "python-dotenv>=1.0.1",
+    "uvicorn[standard]>=0.34.0",
+]
+
+[project.scripts]
+aurora-restore = "agents.agente_residencial_aurora.restore:restore"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
